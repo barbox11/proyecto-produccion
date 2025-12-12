@@ -25,9 +25,9 @@
                     <tr>
                         <td>
                             <img src="<?= base_url('img/orquideas2.jpg') ?>" 
-                                 alt="Orquídea" 
-                                 class="rounded border border-secondary"
-                                 style="width: 100px; height: 100px; object-fit: cover;">
+                                    alt="Orquídea" 
+                                    class="rounded border border-secondary"
+                                    style="width: 100px; height: 100px; object-fit: cover;">
                         </td>
                         <td class="text-start">
                             <h5 class="mb-0">Orquídea Radiante</h5>
@@ -45,9 +45,9 @@
                     <tr>
                         <td>
                             <img src="<?= base_url('img/miniorquideas2.jpg') ?>" 
-                                 alt="Mini Orquídea" 
-                                 class="rounded border border-secondary"
-                                 style="width: 100px; height: 100px; object-fit: cover;">
+                                    alt="Mini Orquídea" 
+                                    class="rounded border border-secondary"
+                                    style="width: 100px; height: 100px; object-fit: cover;">
                         </td>
                         <td class="text-start">
                             <h5 class="mb-0">Mini Orquídea</h5>
@@ -185,9 +185,9 @@
                     <tr>
                         <td>
                             <img src="<?= base_url('img/jade.jpg') ?>" 
-                                 alt="Jade" 
-                                 class="rounded border border-secondary"
-                                 style="width: 100px; height: 100px; object-fit: cover;">
+                                    alt="Jade" 
+                                    class="rounded border border-secondary"
+                                    style="width: 100px; height: 100px; object-fit: cover;">
                         </td>
                         <td class="text-start">
                             <h5 class="mb-0">Jade</h5>
