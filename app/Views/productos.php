@@ -47,7 +47,26 @@
                                 <small class="text-secondary">SKU: <?= $producto['sku'] ?? 'N/A' ?></small>
                             </td>
                             <td>
-                                <span class="badge bg-success rounded-pill px-3"><?= $producto['stock'] ?? 0 ?> disp.</span>
+                                <?php 
+                                    // 1. Obtenemos el stock asegurándonos de que sea un número
+                                    $stock = $producto['stock'] ?? 0;
+                                    
+                                    // 2. Definimos el color por defecto (Verde / bg-success)
+                                    $colorStock = 'bg-success'; 
+
+                                    // 3. Aplicamos las reglas
+                                    if ($stock < 5) {
+                                        $colorStock = 'bg-danger'; // Rojo si es crítico
+                                    } elseif ($stock <= 20) {
+                                        // Amarillo si es bajo. 
+                                        // Nota: Agregamos 'text-dark' porque letra blanca sobre amarillo no se lee bien.
+                                        $colorStock = 'bg-warning text-dark'; 
+                                    }
+                                ?>
+
+                                <span class="badge <?= $colorStock ?> rounded-pill px-3">
+                                    <?= $stock ?> disp.
+                                </span>
                             </td>
                             <td class="fs-5 fw-bold text-success">
                                 $<?= isset($producto['valor']) ? number_format($producto['valor'], 0, ',', '.') : '0' ?>
