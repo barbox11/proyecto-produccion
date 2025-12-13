@@ -20,8 +20,32 @@
             <h3 class="text-success">$<?= number_format($producto['valor'], 0, ',', '.') ?></h3>
             <p>Stock disponible: <span class="badge bg-success"><?= $producto['stock'] ?></span></p>
             
-            <a href="<?= base_url('productos') ?>" class="btn btn-secondary">Volver</a>
-            <button class="btn btn-success">Agregar al carrito</button>
+                <div class="mt-4 d-flex gap-2">
+                    <a href="<?= base_url('productos') ?>" class="btn btn-secondary">Volver</a>
+
+                    <?php 
+                        if (strtolower($producto['estado']) == 'activo'): 
+                    ?>
+                        <a href="<?= base_url('productos/estado/' . $producto['sku'] . '/inactivo') ?>" 
+                        class="btn btn-danger">
+                        Inactivar Producto
+                        </a>
+                    <?php else: ?>
+                        <a href="<?= base_url('productos/estado/' . $producto['sku'] . '/activo') ?>" 
+                        class="btn btn-success">
+                        Activar Producto
+                        </a>
+                    <?php endif; ?>
+                </div>
+            
+                <div class="mt-3">
+                    Estado actual: 
+                    <?php if (strtolower($producto['estado']) == 'activo'): ?>
+                        <span class="badge bg-success">Activo</span>
+                    <?php else: ?>
+                        <span class="badge bg-danger">Inactivo</span>
+                    <?php endif; ?>
+                </div>
         </div>
     </div>
 </div>

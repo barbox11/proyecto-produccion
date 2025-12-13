@@ -9,6 +9,18 @@
             <p class="text-secondary">Disponibilidad inmediata para entrega</p>
         </div>
 
+        <div class="d-flex justify-content-end mb-3 gap-2">
+            <span class="align-self-center text-white me-2">Filtrar por:</span>
+            <div class="btn-group" role="group">
+                <a href="<?= base_url('productos') ?>" class="btn btn-outline-secondary">Todos</a>
+                
+                <a href="<?= base_url('productos/filtrar/activo') ?>" class="btn btn-outline-success">Activos</a>
+                
+                <a href="<?= base_url('productos/filtrar/inactivo') ?>" class="btn btn-outline-danger">Inactivos</a>
+            </div>
+        </div>
+        <div class="table-responsive"> 
+
         <div class="table-responsive">
             <table class="table table-dark table-hover align-middle text-center border-secondary">
                 <thead>
@@ -23,7 +35,7 @@
                 <tbody>
                     <?php if (!empty($productos)): ?>
                         <?php foreach ($productos as $producto): ?>
-                        <tr>
+                        <tr >
                             <td>
                                 <img src="<?= base_url('img/' . ($producto['sku'] ?? 'default') . '.jpg') ?>" 
                                         alt="<?= $producto['nombre'] ?? 'Producto' ?>" 
