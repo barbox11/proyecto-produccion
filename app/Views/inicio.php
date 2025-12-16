@@ -31,7 +31,7 @@
                 <div class="card-body text-center">
                     <h5 class="card-title text-dark fw-bold">Orquídea</h5>
                     <p class="text-muted">70.000 $</p>
-                    <a href="<?= base_url('productos/1'); ?>" class="btn btn-dark rounded-pill px-4">Comprar</a>
+                    <a href="<?= base_url('#'); ?>" class="btn btn-dark rounded-pill px-4">Comprar</a>
                 </div>
             </div>
         </div>
@@ -45,7 +45,7 @@
                 <div class="card-body text-center">
                     <h5 class="card-title text-dark fw-bold">Mini Orquídea</h5>
                     <p class="text-muted">60.000 $</p>
-                    <a href="<?= base_url('productos/2'); ?>" class="btn btn-dark rounded-pill px-4">Comprar</a>
+                    <a href="<?= base_url('#'); ?>" class="btn btn-dark rounded-pill px-4">Comprar</a>
                 </div>
             </div>
         </div>
@@ -59,7 +59,7 @@
                 <div class="card-body text-center">
                     <h5 class="card-title text-dark fw-bold">Orquídea Blanca</h5>
                     <p class="text-muted">50.000 $</p>
-                    <a href="<?= base_url('productos/3'); ?>" class="btn btn-dark rounded-pill px-4">Comprar</a>
+                    <a href="<?= base_url('#'); ?>" class="btn btn-dark rounded-pill px-4">Comprar</a>
                 </div>
             </div>
         </div>
@@ -73,7 +73,7 @@
                 <div class="card-body text-center">
                     <h5 class="card-title text-dark fw-bold">Tulipanes</h5>
                     <p class="text-muted">30.000 $</p>
-                    <a href="<?= base_url('productos/4'); ?>" class="btn btn-dark rounded-pill px-4">Comprar</a>
+                    <a href="<?= base_url('#'); ?>" class="btn btn-dark rounded-pill px-4">Comprar</a>
                 </div>
             </div>
         </div>
