@@ -63,7 +63,7 @@ class Productos extends BaseController
         // Retornamos el sándwich de vistas
         return view('layout/header')
              . view('detalle', $data) // Tu vista se llama detalle.php (singular)
-             . view('layout/footer');
+            . view('layout/footer');
     }
     
     // 3. BUSCADOR (Ya lo tenías, lo dejamos igual)
